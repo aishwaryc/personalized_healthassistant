@@ -1,0 +1,70 @@
+Specialist,Name,Clinic,Address,Phone,Email,Fees
+Dermatologist,"Dr. Neha Gupta","Skin Solutions","45 Derm Lane, Mumbai","+91-9000000001","neha.gupta@example.com",500
+Dermatologist,"Dr. Aarti Malhotra","ClearSkin Clinic","12 Bandra West, Mumbai","+91-9000000002","aarti.malhotra@example.com",600
+Dermatologist,"Dr. Sameer Joshi","DermCare","8 Colaba Causeway, Mumbai","+91-9000000003","sameer.joshi@example.com",550
+Dermatologist,"Dr. Priya Kulkarni","Glow Dermatology","101 Juhu Tara Road, Mumbai","+91-9000000004","priya.kulkarni@example.com",700
+
+Gastroenterologist,"Dr. Priya Sen","Digestive Health Center","22 Peddar Road, Mumbai","+91-9000000011","priya.sen@example.com",800
+Gastroenterologist,"Dr. Rajesh Rao","GutCare Clinic","5 Churchgate Lane, Mumbai","+91-9000000012","rajesh.rao@example.com",750
+Gastroenterologist,"Dr. Meera Shah","Mumbai Gastro","33 Marine Drive, Mumbai","+91-9000000013","meera.shah@example.com",900
+Gastroenterologist,"Dr. Anil Deshpande","DigestWell","18 Andheri East, Mumbai","+91-9000000014","anil.deshpande@example.com",650
+
+Pulmonologist,"Dr. Vikram Rao","Breath Well Clinic","7 Lung Street, Mumbai","+91-9000000021","vikram.rao@example.com",700
+Pulmonologist,"Dr. Kavita Iyer","AirCare Clinic","44 Bandra Kurla Complex, Mumbai","+91-9000000022","kavita.iyer@example.com",800
+Pulmonologist,"Dr. Suresh Nair","PulmoHealth","90 Dadar West, Mumbai","+91-9000000023","suresh.nair@example.com",650
+Pulmonologist,"Dr. Ritu Menon","Lung & Sleep Centre","2 Worli Sea Face, Mumbai","+91-9000000024","ritu.menon@example.com",750
+
+Cardiologist,"Dr. Ashok Sharma","Heart Care Clinic","14 Cuffe Parade, Mumbai","+91-9000000031","ashok.sharma@example.com",1000
+Cardiologist,"Dr. Kiran Bhatia","CardioPlus","77 Lower Parel, Mumbai","+91-9000000032","kiran.bhatia@example.com",1200
+Cardiologist,"Dr. Nikhil Mehta","Mumbai Heart Centre","9 Santacruz East, Mumbai","+91-9000000033","nikhil.mehta@example.com",950
+Cardiologist,"Dr. Leena Kapoor","Heart & Vascular","201 Bandra Kurla Complex, Mumbai","+91-9000000034","leena.kapoor@example.com",1100
+
+Neurologist,"Dr. Ramesh Iyer","Neuro Clinic","12 Brain Ave, Mumbai","+91-9000000041","ramesh.iyer@example.com",900
+Neurologist,"Dr. Ananya Rao","BrainTrust Clinic","56 Goregaon East, Mumbai","+91-9000000042","ananya.rao@example.com",950
+Neurologist,"Dr. Vikram Shah","NeuroHealth","8 Vile Parle, Mumbai","+91-9000000043","vikram.shah@example.com",1000
+Neurologist,"Dr. Sunita Kulkarni","CNS Care","120 Mahim Causeway, Mumbai","+91-9000000044","sunita.kulkarni@example.com",850
+
+Hepatologist,"Dr. Meera Desai","Liver Care Center","3 Hepa Lane, Mumbai","+91-9000000051","meera.desai@example.com",800
+Hepatologist,"Dr. Arvind Nair","HepaHealth","24 Parel, Mumbai","+91-9000000052","arvind.nair@example.com",900
+Hepatologist,"Dr. Sangeeta Patel","Liver Specialists","66 Mulund West, Mumbai","+91-9000000053","sangeeta.patel@example.com",750
+Hepatologist,"Dr. Farah Khan","Advanced Hepatology","3 Andheri West, Mumbai","+91-9000000054","farah.khan@example.com",850
+
+Endocrinologist,"Dr. Kavita Sharma","EndoCare","10 Dadar, Mumbai","+91-9000000061","kavita.sharma@example.com",700
+Endocrinologist,"Dr. Rohit Verma","Hormone Health","88 Bandra West, Mumbai","+91-9000000062","rohit.verma@example.com",750
+Endocrinologist,"Dr. Mehul Joshi","Diabetes & Endocrine Clinic","5 Khar Road, Mumbai","+91-9000000063","mehul.joshi@example.com",800
+Endocrinologist,"Dr. Neeta Rao","Endocrine Centre","200 Malad West, Mumbai","+91-9000000064","neeta.rao@example.com",650
+
+Orthopedic,"Dr. Karan Mehta","Bone & Joint Care","56 Ortho Plaza, Mumbai","+91-9000000071","karan.mehta@example.com",700
+Orthopedic,"Dr. Priyanka Singh","OrthoPlus","9 Bandra, Mumbai","+91-9000000072","priyanka.singh@example.com",750
+Orthopedic,"Dr. Aman Gupta","JointCare","33 Santacruz, Mumbai","+91-9000000073","aman.gupta@example.com",650
+Orthopedic,"Dr. Rahul Desai","Spine & Ortho","88 Dadar, Mumbai","+91-9000000074","rahul.desai@example.com",800
+
+Infectious Disease Specialist,"Dr. Sunil Menon","Infectious Diseases Centre","2 Colaba, Mumbai","+91-9000000081","sunil.menon@example.com",900
+Infectious Disease Specialist,"Dr. Reema Joshi","ID Clinic","19 Bandra East, Mumbai","+91-9000000082","reema.joshi@example.com",850
+Infectious Disease Specialist,"Dr. Alok Sharma","InfectioCare","41 Andheri East, Mumbai","+91-9000000083","alok.sharma@example.com",950
+Infectious Disease Specialist,"Dr. Priya Nair","Tropical & ID Clinic","77 Marine Lines, Mumbai","+91-9000000084","priya.nair@example.com",800
+
+Allergist,"Dr. Amit Bansal","Allergy & Asthma Centre","5 Juhu, Mumbai","+91-9000000091","amit.bansal@example.com",600
+Allergist,"Dr. Meera Kulkarni","AllerCare","30 Bandra West, Mumbai","+91-9000000092","meera.kulkarni@example.com",650
+Allergist,"Dr. Sohail Khan","Allergy Specialists","12 Andheri, Mumbai","+91-9000000093","sohail.khan@example.com",550
+Allergist,"Dr. Nisha Patil","Mumbai Allergy Clinic","99 Dadar West, Mumbai","+91-9000000094","nisha.patil@example.com",700
+
+Urologist,"Dr. Parth Shah","UroHealth","11 Fort, Mumbai","+91-9000000101","parth.shah@example.com",700
+Urologist,"Dr. Rhea Mehta","Urinary Care","60 Bandra Kurla Complex, Mumbai","+91-9000000102","rhea.mehta@example.com",750
+Urologist,"Dr. Vikram Patel","Urology Centre","44 Colaba, Mumbai","+91-9000000103","vikram.patel@example.com",650
+Urologist,"Dr. Saba Khan","Stone & Uro Clinic","120 Andheri West, Mumbai","+91-9000000104","saba.khan@example.com",800
+
+Rheumatologist,"Dr. Anil Kapoor","RheumaCare","3 Churchgate, Mumbai","+91-9000000111","anil.kapoor@example.com",700
+Rheumatologist,"Dr. Lata Iyer","JointWell","27 Bandra, Mumbai","+91-9000000112","lata.iyer@example.com",750
+Rheumatologist,"Dr. Rohini Desai","Arthritis Clinic","55 Dadar, Mumbai","+91-9000000113","rohini.desai@example.com",650
+Rheumatologist,"Dr. Kunal Shah","Autoimmune & Rheuma","9 Fort, Mumbai","+91-9000000114","kunal.shah@example.com",800
+
+Vascular Surgeon,"Dr. Suresh Rao","Vascular Care","18 Grant Road, Mumbai","+91-9000000121","suresh.rao@example.com",1200
+Vascular Surgeon,"Dr. Mitali Deshpande","Vein & Vascular","41 Bandra West, Mumbai","+91-9000000122","mitali.deshpande@example.com",1150
+Vascular Surgeon,"Dr. Hitesh Patel","Vascular Centre","77 Lower Parel, Mumbai","+91-9000000123","hitesh.patel@example.com",1250
+Vascular Surgeon,"Dr. Anuja Sharma","Mumbai Vascular Clinic","200 Colaba, Mumbai","+91-9000000124","anuja.sharma@example.com",1100
+
+General Physician,"Dr. Suman Patel","City Health Clinic","101 Main Road, Mumbai","+91-9000000131","suman.patel@example.com",400
+General Physician,"Dr. Manish Kumar","Family Clinic","6 Ghatkopar, Mumbai","+91-9000000132","manish.kumar@example.com",350
+General Physician,"Dr. Rekha Nair","HealthPoint","44 Malad, Mumbai","+91-9000000133","rekha.nair@example.com",300
+General Physician,"Dr. Ayesha Khan","CareWell Clinic","78 Kurla, Mumbai","+91-9000000134","ayesha.khan@example.com",450
